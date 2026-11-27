@@ -18,6 +18,9 @@ class SystemBootstrap:
             logging.warning(f"Missing env vars: {missing} (Warning only for dev setup)")
 
     def warmup(self):
+        if os.getenv("SKIP_WARMUP", "0") == "1" or self.mode in ("DEV", "CLOUD"):
+            logging.info("[BOOT] Skipping eager heavy model warmup for cloud efficiency (lazy loading active)")
+            return
         logging.info("[BOOT] Starting deep system warmup (No First-Request Cold Starts Allowed)")
         
         # 1. Warm Database Pool

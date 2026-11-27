@@ -10,11 +10,16 @@ RUN apt-get update && apt-get install -y \
     g++ \
     && rm -rf /var/lib/apt/lists/*
 
+# Install lightweight CPU-only PyTorch first (saves ~3.5GB disk and avoids CUDA memory overhead on 512MB RAM)
+RUN pip install --no-cache-dir --extra-index-url https://download.pytorch.org/whl/cpu torch
+
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
 ENV PYTHONUNBUFFERED=1
+ENV SKIP_WARMUP=1
+ENV DOCINTEL_MODE=CLOUD
 
 CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000}"]
