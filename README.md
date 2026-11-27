@@ -6,7 +6,6 @@
 ![React](https://img.shields.io/badge/React-18.3.1-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16.0-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Compliance](https://img.shields.io/badge/Compliance-SOC2_Type_II-0F9D58?style=for-the-badge&logo=shield&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
 **Autonomous Enterprise Document Intelligence and Multimodal Decision Platform**
@@ -80,7 +79,7 @@ flowchart TD
 - **Dynamic Review Explorer & Workspace**: Explorer sidebar organizing files into Invoices, Legal Contracts, Compliance Audits, and Visual Media. Includes zoom/pan/rotate controls, live OCR streams, and one-click JSON/CSV exports.
 - **Context-Aware AI Copilot**: Document assistant that welcomes users, explains field values, provides risk rationales, describes visual attributes, and searches across tenant archives.
 - **Workflow Designer**: Visual canvas for pipeline orchestration with node dependency validation, minimap, drag-and-drop connections, and node inspectors.
-- **Zero Hallucination Compliance Guard**: Deterministic business action engine enforcing spend thresholds, signature validation, vendor whitelist verification, and HIPAA/PII redaction rules.
+- **Deterministic Compliance Guard**: Rule-driven business action engine enforcing spend thresholds, signature validation, vendor whitelist verification, and automated redaction without relying on unconstrained generative output.
 
 ---
 
@@ -106,7 +105,7 @@ DocuMatrix AI classifies documents and operational actions through a determinist
 - **Document Processing**: PyPDF, PDFium, Pillow (PIL), Windows Media OCR, Tesseract OCR
 - **Intelligence & RAG**: Dense Vector Embeddings (3072D), BM25 Retrieval, SentenceTransformers, Rerankers
 - **Data & Storage**: SQLite / PostgreSQL, MinIO Object Storage, Redis Cache
-- **Observability**: Prometheus Metrics, Structured Event Streams, SOC2 Audit Logging
+- **Observability**: Prometheus Metrics, Structured Event Streams, Tamper-Evident Audit Logging
 
 ---
 
@@ -193,5 +192,5 @@ DocuMatrix AI classifies documents and operational actions through a determinist
 This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
 
 **Sri Chandra Pappu**  
-*Creator & Lead Developer — A11yLens*  
+*Creator & Lead Developer — DocuMatrix AI*  
 [LinkedIn Profile](https://www.linkedin.com/in/chandrapappu1609)
